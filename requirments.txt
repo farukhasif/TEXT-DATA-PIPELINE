@@ -1,0 +1,9 @@
+chromadb
+langdetect
+sentence-transformers
+spacy
+pandas
+pyarrow
+pytest
+datasets
+torch
